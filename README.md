@@ -1,16 +1,17 @@
-## Hi there 👋
+## Hi there 👋  
+<div align="center">
+  <h1>สวัสดีค่ะ ชื่อ อาย นภัสวรรณ ใจหาญ🌷✨</h1>
+</div>
 
-<!--
-**NaphatsawanChaihan/NaphatsawanChaihan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### 🛠️ Tech Stack & Tools
+- **Languages:** HTML, CSS, JavaScript, TypeScript, Python
+- **Frameworks & Libraries:** React, Next.js, Tailwind CSS
+- **Tools:** Git, GitHub, VS Code, Figma
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 💌 ช่องทางการติดต่อ (Contact Me)
+- 📧 **Email:** naphatsawan.c@ku.th
+- 💬 **Line ID:** `0931723947`
